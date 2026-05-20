@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sistema de Alumbrado Público</title>
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: Arial, sans-serif;
+    }
+
+    body {
+      background: #f1f5f9;
+      color: #1e293b;
+      line-height: 1.6;
+    }
+
+    header {
+      background: #facc15;
+      padding: 50px 20px;
+      text-align: center;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+    }
+
+    header h1 {
+      font-size: 3rem;
+      margin-bottom: 15px;
+    }
+
+    header p {
+      max-width: 800px;
+      margin: auto;
+      font-size: 1.2rem;
+    }
+
+    .container {
+      width: 90%;
+      max-width: 1200px;
+      margin: auto;
+      padding: 50px 0;
+    }
+
+    .hero {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 40px;
+      align-items: center;
+      margin-bottom: 60px;
+    }
+
+    .hero img {
+      width: 100%;
+      border-radius: 20px;
+      box-shadow: 0 6px 15px rgba(0,0,0,0.2);
+    }
+
+    .cards {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 25px;
+      margin-top: 40px;
+      margin-bottom: 60px;
+    }
+
+    .card {
+      background: white;
+      padding: 25px;
+      border-radius: 20px;
+      box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+      transition: 0.3s;
+    }
+
+    .card:hover {
+      transform: translateY(-5px);
+    }
+
+    .card h3 {
+      margin: 15px 0;
+      font-size: 1.5rem;
+    }
+
+    .emoji {
+      font-size: 3rem;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      background: white;
+      border-radius: 15px;
+      overflow: hidden;
+      box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+      margin-bottom: 60px;
+    }
+
+    table th {
+      background: #fde047;
+      padding: 15px;
+    }
+
+    table td {
+      padding: 15px;
+      border-bottom: 1px solid #ddd;
+    }
+
+    .form-section {
+      background: #0f172a;
+      color: white;
+      padding: 50px 30px;
+      border-radius: 20px;
+    }
+
+    .form-section h2 {
+      text-align: center;
+      margin-bottom: 30px;
+    }
+
+    form {
+      display: flex;
+      flex-direction: column;
+      gap: 20px;
+      max-width: 700px;
+      margin: auto;
+    }
+
+    input,
+    textarea {
+      padding: 15px;
+      border: none;
+      border-radius: 10px;
+      font-size: 1rem;
+    }
+
+    button {
+      background: #facc15;
+      color: #000;
+      border: none;
+      padding: 15px;
+      font-size: 1rem;
+      border-radius: 10px;
+      cursor: pointer;
+      transition: 0.3s;
+      font-weight: bold;
+    }
+
+    button:hover {
+      background: #fde047;
+    }
+
+    footer {
+      background: #020617;
+      color: #cbd5e1;
+      text-align: center;
+      padding: 20px;
+      margin-top: 50px;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Sistema de Alumbrado Público</h1>
+    <p>
+      Tecnología, eficiencia y seguridad para iluminar calles, parques y avenidas de manera sostenible.
+    </p>
+  </header>
+
+  <div class="container">
+
+    <section class="hero">
+      <div>
+        <h2>¿Qué es el alumbrado público?</h2>
+        <br>
+        <p>
+          El sistema de alumbrado público es un conjunto de luminarias, postes y sistemas eléctricos diseñados para iluminar espacios urbanos durante la noche.
+        </p>
+        <br>
+        <p>
+          Su objetivo principal es mejorar la seguridad vial, reducir accidentes y brindar mayor tranquilidad a la comunidad.
+        </p>
+      </div>
+
+      <div>
+        <img src="https://images.unsplash.com/photo-1509395176047-4a66953fd231?q=80&w=1200&auto=format&fit=crop" alt="Alumbrado público">
+      </div>
+    </section>
+
+    <section>
+      <h2 style="text-align:center; margin-bottom:20px;">Beneficios del Sistema</h2>
+
+      <div class="cards">
+
+        <div class="card">
+          <div class="emoji">??</div>
+          <h3>Eficiencia Energética</h3>
+          <p>
+            Uso de luminarias LED que reducen el consumo eléctrico y mejoran la duración del sistema.
+          </p>
+        </div>
+
+        <div class="card">
+          <div class="emoji">??</div>
+          <h3>Mayor Seguridad</h3>
+          <p>
+            Una iluminación adecuada ayuda a disminuir accidentes y mejora la vigilancia en espacios públicos.
+          </p>
+        </div>
+
+        <div class="card">
+          <div class="emoji">??</div>
+          <h3>Sostenibilidad</h3>
+          <p>
+            Los sistemas modernos generan menor impacto ambiental y permiten un mejor aprovechamiento energético.
+          </p>
+        </div>
+
+      </div>
+    </section>
+
+    <section>
+      <h2 style="text-align:center; margin-bottom:20px;">Tipos de Luminarias</h2>
+
+      <table>
+        <thead>
+          <tr>
+            <th>Tipo</th>
+            <th>Consumo</th>
+            <th>Duración</th>
+            <th>Uso Común</th>
+          </tr>
+        </thead>
+
+        <tbody>
+          <tr>
+            <td>LED</td>
+            <td>Bajo</td>
+            <td>50,000 horas</td>
+            <td>Calles y avenidas</td>
+          </tr>
+
+          <tr>
+            <td>Sodio</td>
+            <td>Medio</td>
+            <td>24,000 horas</td>
+            <td>Carreteras</td>
+          </tr>
+
+          <tr>
+            <td>Solar</td>
+            <td>Muy bajo</td>
+            <td>40,000 horas</td>
+            <td>Parques y zonas rurales</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section class="form-section">
+      <h2>Reporte de Fallas</h2>
+
+      <form>
+        <input type="text" placeholder="Nombre">
+
+        <input type="text" placeholder="Ubicación de la falla">
+
+        <textarea rows="5" placeholder="Descripción del problema"></textarea>
+
+        <button type="submit">Enviar Reporte</button>
+      </form>
+    </section>
+
+  </div>
+
+  <footer>
+    <p>© 2026 Sistema de Alumbrado Público | Proyecto Web Educativo</p>
+  </footer>
+
+</body>
+</html>
